@@ -1,5 +1,5 @@
 '''candies = 10
-for i in range(candies): # or for in rande(0,candies):
+for i in range(0,candies): # or for in range(0,candies):
     print("give to friend")
 print("no candies")'''
 
